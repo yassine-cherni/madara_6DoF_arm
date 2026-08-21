@@ -1,3 +1,5 @@
+
+
 # Madara 6DoF Arm
 
 > **Status: 🚧 In Progress**
@@ -19,7 +21,7 @@ A 6-DOF robotic arm  **ROS 2 Humble · MoveIt2 · Ignition Gazebo Fortress · Ra
 | SBC | Raspberry Pi 5 |
 | Microcontroller | Arduino Uno |
 | DC Motor (base) | JGA25-371 12V 18RPM + quadrature encoder |
-| Servos (×5) | MG996R |
+| Servos (×5) | MG966R |
 | Motor driver | L298N H-Bridge |
 | Camera | Raspberry Pi Camera Module v2 (IMX219) |
 
